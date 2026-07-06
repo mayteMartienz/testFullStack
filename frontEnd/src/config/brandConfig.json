@@ -1,0 +1,30 @@
+{
+  "shopinbaz": {
+    "name": "shopinbaz",
+    "logo": "shopinbaz.png",
+    "welcomeTitle": "¡Te damos la bienvenida a shopinbaz!",
+    "welcomeSubtitle": "Usa tu préstamo como dinero en efectivo o compra en donde quieras.",
+    "inputPlaceholder": "Escribe tu nombre",
+    "theme": {
+      "primaryColor": "#9333ea",
+      "buttonBg": "#e4e4e7",
+      "buttonText": "#3f3f46",
+      "buttonHoverBg": "#9333ea",
+      "buttonHoverText": "#ffffff"
+    }
+  },
+  "elektra": {
+    "name": "Préstamo Elektra",
+    "logo": "elektra.png",
+    "welcomeTitle": "¡Te damos la bienvenida a Préstamo Elektra!",
+    "welcomeSubtitle": "Usa tu préstamo como dinero en efectivo o compra en donde quieras.",
+    "inputPlaceholder": "Escribe tu nombre",
+    "theme": {
+      "primaryColor": "#dc2626",
+      "buttonBg": "#e4e4e7",
+      "buttonText": "#3f3f46",
+      "buttonHoverBg": "#dc2626",
+      "buttonHoverText": "#ffffff"
+    }
+  }
+}
